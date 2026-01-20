@@ -1,0 +1,28 @@
+# Azure Developer CLI
+.azure/
+
+# Environment files
+.env
+.env.*
+!.env.sample
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Kubernetes
+kubeconfig

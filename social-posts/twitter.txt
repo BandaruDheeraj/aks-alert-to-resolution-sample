@@ -1,0 +1,9 @@
+🚨 New blog: From Alert to Resolution - How Azure SRE Agent autonomously fixed my AKS cluster at 3 AM
+
+Azure Monitor alert → Root cause analysis → Auto-remediation → Outlook report
+
+All without waking me up! 🛏️
+
+🔗 [BLOG_URL]
+
+#Azure #SREAgent #DevOps #Kubernetes #AKS #AI

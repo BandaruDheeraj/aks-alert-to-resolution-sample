@@ -1,0 +1,7 @@
+{
+  "containerServiceManagedClusters": "aks-",
+  "operationalInsightsWorkspaces": "log-",
+  "resourcesResourceGroups": "rg-",
+  "insightsActionGroups": "ag-",
+  "insightsScheduledQueryRules": "sqr-"
+}

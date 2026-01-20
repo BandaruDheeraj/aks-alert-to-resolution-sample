@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+
+name: aks-alert-to-resolution
+metadata:
+  template: azd-init@1.0.0
+
+# No application services - this is infrastructure-only sample
+# The workloads are deployed via post-provision hooks
+
+infra:
+  provider: bicep
+  path: ./infra
+  module: main
+
+hooks:
+  postprovision:
+    windows:
+      shell: pwsh
+      run: ./scripts/postprovision.ps1
+      interactive: true
+      continueOnError: false
+    posix:
+      shell: sh
+      run: ./scripts/postprovision.sh
+      continueOnError: false
+
+  # Optional: inject failure after deployment for demo
+  # Run manually with: azd hooks run postdeploy
+  postdeploy:
+    windows:
+      shell: pwsh
+      run: ./scripts/postdeploy.ps1
+      interactive: true
+      continueOnError: true
+    posix:
+      shell: sh  
+      run: ./scripts/postdeploy.sh
+      continueOnError: true

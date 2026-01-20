@@ -1,0 +1,35 @@
+🚨 From Alert to Resolution: Autonomous AKS Incident Response with Azure SRE Agent
+
+It's 3 AM. Your AKS cluster is on fire. Pods are crashing, nodes are under memory pressure, and alerts are flooding in.
+
+Traditionally, this means:
+❌ Wake up and open your laptop
+❌ 30+ minutes of manual kubectl investigation  
+❌ Risk of making errors while sleep-deprived
+❌ Write a post-incident report afterward
+
+But what if your AI assistant could handle all of this autonomously?
+
+In my latest blog post, I walk through an end-to-end demo where Azure SRE Agent:
+
+✅ Receives the incident via Azure Monitor connector
+✅ Investigates the cluster automatically (node status, pod events, resource usage)
+✅ Identifies the root cause (a rogue workload consuming 6GB of memory)
+✅ Executes safe remediation (scales down the offending deployment)
+✅ Sends me a detailed report via Outlook
+
+The entire incident was resolved in 14 minutes—while I was still sleeping.
+
+I've also published a complete sample environment you can deploy yourself with a single command to see this in action.
+
+Key insights from this demo:
+🔔 Azure Monitor integration enables true autonomous response
+🔍 AI doesn't just report symptoms—it finds the actual root cause
+🛠️ Every remediation action is fully audited
+📧 Stakeholder communication is automated
+
+📖 Read the full blog post: [BLOG_URL]
+
+📦 Try the sample yourself: github.com/Azure/sre-agent-samples
+
+#Azure #SREAgent #SiteReliabilityEngineering #DevOps #Kubernetes #AKS #CloudComputing #AI #IncidentManagement #Automation #AIOps
