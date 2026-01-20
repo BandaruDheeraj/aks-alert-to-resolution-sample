@@ -6,4 +6,6 @@ All without waking me up! 🛏️
 
 🔗 [BLOG_URL]
 
+📦 https://github.com/BandaruDheeraj/aks-alert-to-resolution-sample
+
 #Azure #SREAgent #DevOps #Kubernetes #AKS #AI

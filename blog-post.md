@@ -62,8 +62,8 @@ Before we start, ensure you have:
 
 ```bash
 # Clone the sample repository
-git clone https://github.com/Azure/sre-agent-samples
-cd sre-agent-samples/aks-alert-to-resolution
+git clone https://github.com/BandaruDheeraj/aks-alert-to-resolution-sample
+cd aks-alert-to-resolution-sample
 
 # Deploy everything with one command
 azd up
@@ -333,8 +333,8 @@ Deploy this sample environment and experience autonomous incident response:
 
 ```bash
 # Clone the sample repository
-git clone https://github.com/Azure/sre-agent-samples
-cd sre-agent-samples/aks-alert-to-resolution
+git clone https://github.com/BandaruDheeraj/aks-alert-to-resolution-sample
+cd aks-alert-to-resolution-sample
 
 # Deploy everything with Azure Developer CLI
 azd up
@@ -346,7 +346,7 @@ azd hooks run postdeploy
 azd down
 ```
 
-📦 **Repository:** [github.com/Azure/sre-agent-samples](https://github.com/Azure/sre-agent-samples)
+📦 **Repository:** [github.com/BandaruDheeraj/aks-alert-to-resolution-sample](https://github.com/BandaruDheeraj/aks-alert-to-resolution-sample)
 
 ---
 

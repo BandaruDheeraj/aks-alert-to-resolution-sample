@@ -30,6 +30,6 @@ Key insights from this demo:
 
 📖 Read the full blog post: [BLOG_URL]
 
-📦 Try the sample yourself: github.com/Azure/sre-agent-samples
+📦 Try the sample yourself: github.com/BandaruDheeraj/aks-alert-to-resolution-sample
 
 #Azure #SREAgent #SiteReliabilityEngineering #DevOps #Kubernetes #AKS #CloudComputing #AI #IncidentManagement #Automation #AIOps

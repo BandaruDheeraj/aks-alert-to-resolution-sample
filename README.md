@@ -30,8 +30,8 @@ This sample creates a complete incident response scenario where:
 
 ```bash
 # Clone the sample repository
-git clone https://github.com/Azure/sre-agent-samples
-cd sre-agent-samples/aks-alert-to-resolution
+git clone https://github.com/BandaruDheeraj/aks-alert-to-resolution-sample
+cd aks-alert-to-resolution-sample
 
 # Initialize and deploy with a single command
 azd up
